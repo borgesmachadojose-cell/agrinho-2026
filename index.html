@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> agro forte- Jogo de Agricultura Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>🌱 EcoFazenda</h1>
+        <p class="subtitle">Gerencie sua fazenda de forma sustentável!</p>
+
+        <div class="status-panel">
+            <div class="status-card">💰 Dinheiro: <span id="money">R$ 1000</span></div>
+            <div class="status-card">🌾 Alimento: <span id="food">0 kg</span></div>
+            <div class="status-card">⚠️ Poluição: <span id="pollution">0%</span></div>
+            <div class="status-card">📅 Turno: <span id="turn">1</span></div>
+        </div>
+
+        <div class="actions-panel">
+            <h2>Escolha sua ação neste turno:</h2>
+            <div class="button-group">
+                <button onclick="actionPlantarComum()">🚜 Plantio Tradicional (Rápido, mas polui)</button>
+                <button onclick="actionPlantarAgro()">🥑 Agroecologia (Caro, mas limpo)</button>
+                <button onclick="actionReflorestar()">🌳 Reflorestar (Reduz poluição)</button>
+                <button onclick="actionVender()">💰 Vender Produção</button>
+            </div>
+        </div>
+
+        <div class="log-panel">
+            <h3>Histórico da Fazenda:</h3>
+            <div id="log-messages">Bem-vindo ao EcoFazenda! Faça suas escolhas com sabedoria.</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
